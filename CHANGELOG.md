@@ -7,7 +7,8 @@ a minor version may change how commands behave.
 
 ### Fixed
 - `whynot cron --json` includes the warning about `%` in `setup_notes` when
-  you pass a command directly. BusyBox cron has no such warning (#100).
+  you pass a command directly. BusyBox cron has no such warning.
+  Fixed by Muhammad Usama (@MUHAMMADUSAMA64874) in #100.
 
 ### Added
 - A clue when a program may be damaged or built for another processor or
