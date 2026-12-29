@@ -259,6 +259,8 @@ shell, the time zone, whether there is a terminal, umask, and the open-file limi
 
 Add `--yes` to skip the question and `--json` for output a program can read. In
 `--json`, `setup_notes` holds what whynot had to assume about cron or ssh here.
+For `whynot cron --yes --json -- date +%F`, it also warns that cron treats
+`%` as a line break. BusyBox cron treats it literally.
 
 | Exit code | `cron`, `ci`, `ssh` | `explain` |
 | --- | --- | --- |

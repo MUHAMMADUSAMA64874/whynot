@@ -145,6 +145,12 @@ Only list the differences.
 Runs nothing.
 .It Fl -json
 Print JSON.
+For
+.Cm cron
+without
+.Fl c ,
+.Dv setup_notes
+includes a warning if the command contains a % and cron treats it as a line break.
 .It Fl -input Ar text
 Type this when the command asks a question.
 Can be given more than once.
